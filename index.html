@@ -82,12 +82,26 @@
 
   <!-- 타이틀 -->
   <div id="title-screen">
-    <h1>May Attorney</h1>
-    <p class="subtitle">메이 변호사의 첫 번째 재판</p>
+    <div class="t-rays"></div>
+    <div class="t-split"></div>
+    <svg class="t-scales" viewBox="0 0 200 200" aria-hidden="true">
+      <g fill="none" stroke="currentColor" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M100 30 V170 M60 170 H140 M40 55 H160"/>
+        <circle cx="100" cy="28" r="8" fill="currentColor"/>
+        <path d="M40 55 L18 110 H62 Z M160 55 L138 110 H182 Z"/>
+      </g>
+    </svg>
+    <div class="t-logo">
+      <div class="t-tag">COURTROOM BATTLE ADVENTURE</div>
+      <h1><span class="t-may">May</span><span class="t-att">Attorney</span></h1>
+      <div class="t-ribbon">메이 변호사의 첫 번째 재판</div>
+    </div>
+    <div class="t-bubble">이의 있음!</div>
     <div class="title-buttons">
       <button id="btn-new" class="primary">새 게임</button>
       <button id="btn-continue">이어하기</button>
     </div>
+    <p class="t-press">— PRESS START —</p>
     <p class="hint">클릭 / Space: 진행 · E: 법정기록 · L: 대사기록 · ←→: 증언 이동</p>
   </div>
 
